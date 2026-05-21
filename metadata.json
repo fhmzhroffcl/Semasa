@@ -1,0 +1,6 @@
+{
+  "name": "Semasa",
+  "description": "Terkini. Hidup. Untuk Semua. Malaysia's live chronological feed tracking weather, fuel prices, transit, and news with AI summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
